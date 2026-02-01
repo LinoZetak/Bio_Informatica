@@ -1,0 +1,2 @@
+organismo,longitud_bp,contenido_gc,total_genes,total_cds,conteo_atg,stop_codons
+Escherichia coli str. K-12 substr. MG1655,4641652,50.79,4651,4318,76282,"{'TAA': 68858, 'TAG': 27254, 'TGA': 83532}"

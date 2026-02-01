@@ -1,0 +1,13 @@
+{
+    "organismo": "Escherichia coli str. K-12 substr. MG1655",
+    "longitud_bp": 4641652,
+    "contenido_gc": 50.79,
+    "total_genes": 4651,
+    "total_cds": 4318,
+    "conteo_atg": 76282,
+    "stop_codons": {
+        "TAA": 68858,
+        "TAG": 27254,
+        "TGA": 83532
+    }
+}
